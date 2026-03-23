@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #1d1d1d, #363636);
+}
+
+.headingPrimary {
+  color: #e1e0e0;
+}
+
+.headingDiv {
+  background-color: #555;
+  box-shadow: 0.2px 1px 10px #fff;
+  padding-block: 30px;
+  text-align: center;
+}
+
+.userCard {
+  padding-inline: 50px;
+  padding-block: 20px;
+}
+
+.cardList {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 50px;
+}
+
+.btnSlider {
+    font-size: x-large;
+    width: 40px;
+    padding-top: -4px;
+}
+
+/* Card */
+.card {
+  font-size: 14px;
+  width: 300px;
+  background: #d6d6d6;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  margin-inline: 10px;
+}
+
+.ul-box {
+  padding-block: 10px; 
+  width: 325px;
+  display: flex;
+  list-style: none;
+  transition: all 0.2s linear;
+}
+.slider{
+  overflow: hidden;
+}
+
+/* Image */
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Name */
+.card h2 {
+  margin: 10px 0 5px;
+}
+
+/* Username */
+.username {
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* Bio */
+.bio {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* Info */
+.info {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Location */
+.location {
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Button */
+.card a {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #0f1809;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  background: #484849;
+}
+
+li{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.teacher-Rank{
+  text-align: center;
+  margin-block: 10px;
+  margin-top: 20px;
+}
+.teacher-Rank h3{
+  color: #fff;
+  border: 2px solid #fff;
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 100%;
+}
